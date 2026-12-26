@@ -1,0 +1,364 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. All even positions on invariant factors of order 2n for n up to 500. Includes ten subgroup order histograms.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Groups / Dicyclic.Inversion.Base.minus"
+      lean: Dicyclic.Inversion.Base.minus
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.label_eq_iff"
+      lean: Dicyclic.Inversion.Projection.label_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.int_mem"
+      lean: Dicyclic.Inversion.Base.int_mem
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join"
+      lean: Dicyclic.Inversion.Base.join
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join_le_iff"
+      lean: Dicyclic.Inversion.Base.join_le_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.prune"
+      lean: Dicyclic.Types.prune
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.masks_cover"
+      lean: Dicyclic.Types.masks_cover
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.positive"
+      lean: Dicyclic.Types.positive
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.Iso.order_eq"
+      lean: Dicyclic.Types.Iso.order_eq
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_strict"
+      lean: Dicyclic.Types.order_strict
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.rep_tag"
+      lean: Dicyclic.Types.rep_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_tag"
+      lean: Dicyclic.Types.order_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_tag"
+      lean: Dicyclic.Types.index_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.below_iff"
+      lean: Dicyclic.Types.below_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_divides"
+      lean: Dicyclic.Types.index_divides
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.homogeneous"
+      lean: Dicyclic.Types.homogeneous
+      module: Solution
+      status: proved
+    - source: "OrderTypes / Dicyclic.OrderTypes.has_order"
+      lean: Dicyclic.OrderTypes.has_order
+      module: Solution
+      status: proved
+    - source: "OrderTypes / Dicyclic.OrderTypes.IsOrd.cyclic"
+      lean: Dicyclic.OrderTypes.IsOrd.cyclic
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.chain.lower"
+      lean: Dicyclic.OrderChecks.chain.lower
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.chain.prod"
+      lean: Dicyclic.OrderChecks.chain.prod
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.chain.divisor"
+      lean: Dicyclic.OrderChecks.chain.divisor
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.mem_generate"
+      lean: Dicyclic.OrderChecks.mem_generate
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.nodup_map"
+      lean: Dicyclic.OrderChecks.nodup_map
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.nodup_flat"
+      lean: Dicyclic.OrderChecks.nodup_flat
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.unique_generate"
+      lean: Dicyclic.OrderChecks.unique_generate
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.mem_positions"
+      lean: Dicyclic.OrderChecks.mem_positions
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.mem_tests"
+      lean: Dicyclic.OrderChecks.mem_tests
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.unique_tests"
+      lean: Dicyclic.OrderChecks.unique_tests
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.chain.last"
+      lean: Dicyclic.OrderChecks.chain.last
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.chain.small"
+      lean: Dicyclic.OrderChecks.chain.small
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.Coordinates.maximum"
+      lean: Dicyclic.OrderChecks.Coordinates.maximum
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.classified"
+      lean: Dicyclic.OrderChecks.classified
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.coordinate"
+      lean: Dicyclic.OrderChecks.coordinate
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.coordinate_check"
+      lean: Dicyclic.OrderChecks.coordinate_check
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.chain.snoc"
+      lean: Dicyclic.OrderChecks.chain.snoc
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.multiple"
+      lean: Dicyclic.OrderChecks.multiple
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.lift_generator"
+      lean: Dicyclic.OrderChecks.lift_generator
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.lift_chain"
+      lean: Dicyclic.OrderChecks.lift_chain
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.covers"
+      lean: Dicyclic.OrderChecks.covers
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.realized"
+      lean: Dicyclic.OrderChecks.realized
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.even_position"
+      lean: Dicyclic.OrderChecks.even_position
+      module: Solution
+      status: proved
+    - source: "OrderChecks / Dicyclic.OrderChecks.test_coverage"
+      lean: Dicyclic.OrderChecks.test_coverage
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.display_spec"
+      lean: Dicyclic.OrderChecks.display_spec
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.actual_spec"
+      lean: Dicyclic.OrderChecks.actual_spec
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.computed"
+      lean: Dicyclic.OrderChecks.computed
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.cyclic_rows"
+      lean: Dicyclic.OrderChecks.cyclic_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.graph_card"
+      lean: Dicyclic.OrderChecks.graph_card
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.grid_rows"
+      lean: Dicyclic.OrderChecks.grid_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.single_rows"
+      lean: Dicyclic.OrderChecks.single_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.short_rows"
+      lean: Dicyclic.OrderChecks.short_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.long_rows"
+      lean: Dicyclic.OrderChecks.long_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.middle_rows"
+      lean: Dicyclic.OrderChecks.middle_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.square_rows"
+      lean: Dicyclic.OrderChecks.square_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.nine_frame"
+      lean: Dicyclic.OrderChecks.nine_frame
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.elementary_nine"
+      lean: Dicyclic.OrderChecks.elementary_nine
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.cube_rows"
+      lean: Dicyclic.OrderChecks.cube_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.pair_rows"
+      lean: Dicyclic.OrderChecks.pair_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.killed_fin"
+      lean: Dicyclic.OrderChecks.killed_fin
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.all_torsion"
+      lean: Dicyclic.OrderChecks.all_torsion
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.pair_39"
+      lean: Dicyclic.OrderChecks.pair_39
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.triple_3"
+      lean: Dicyclic.OrderChecks.triple_3
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.odd_rows"
+      lean: Dicyclic.OrderChecks.odd_rows
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.pair_card"
+      lean: Dicyclic.OrderChecks.pair_card
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.triple_card"
+      lean: Dicyclic.OrderChecks.triple_card
+      module: Solution
+      status: proved
+    - source: "OrderChecksTables / Dicyclic.OrderChecks.ten_histograms"
+      lean: Dicyclic.OrderChecks.ten_histograms
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.mem_cases"
+      lean: Dicyclic.OrderChecks.mem_cases
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.unique_cases"
+      lean: Dicyclic.OrderChecks.unique_cases
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.count_cases"
+      lean: Dicyclic.OrderChecks.count_cases
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.interval_total"
+      lean: Dicyclic.OrderChecks.interval_total
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.first_hundred"
+      lean: Dicyclic.OrderChecks.first_hundred
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.second_hundred"
+      lean: Dicyclic.OrderChecks.second_hundred
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.third_hundred"
+      lean: Dicyclic.OrderChecks.third_hundred
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.fourth_hundred"
+      lean: Dicyclic.OrderChecks.fourth_hundred
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.fifth_hundred"
+      lean: Dicyclic.OrderChecks.fifth_hundred
+      module: Solution
+      status: proved
+    - source: "OrderChecksRun / Dicyclic.OrderChecks.statistics"
+      lean: Dicyclic.OrderChecks.statistics
+      module: Solution
+      status: proved
+    - source: "OrderChecksVerified / Dicyclic.OrderChecks.acceptance"
+      lean: Dicyclic.OrderChecks.acceptance
+      module: Solution
+      status: proved
+    - source: "OrderChecksVerified / Dicyclic.OrderChecks.universal"
+      lean: Dicyclic.OrderChecks.universal
+      module: Solution
+      status: proved
+    - source: "OrderChecksVerified / Dicyclic.OrderChecks.orders_verified"
+      lean: Dicyclic.OrderChecks.orders_verified
+      module: Solution
+      status: proved
